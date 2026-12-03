@@ -249,7 +249,12 @@
     "2026-11-16:NET:SHORT:6",
     "2026-11-16:PNR:BULL:4",
     "2026-11-16:PPG:BULL:3",
-    "2026-11-16:UPS:BULL:2"
+    "2026-11-16:UPS:BULL:2",
+    "2026-11-23:OKTA:SHORT:3",
+    "2026-11-23:PANW:SHORT:5",
+    "2026-11-23:RBRK:SHORT:2",
+    "2026-11-23:SYY:SHORT:4",
+    "2026-11-23:ZS:SHORT:1"
   ],
   "evaluated_recommendations": [
     "2026-06-03:AAPL:3",
@@ -501,7 +506,12 @@
     "2026-11-16:NET:SHORT:6",
     "2026-11-16:PNR:BULL:4",
     "2026-11-16:PPG:BULL:3",
-    "2026-11-16:UPS:BULL:2"
+    "2026-11-16:UPS:BULL:2",
+    "2026-11-23:OKTA:SHORT:3",
+    "2026-11-23:PANW:SHORT:5",
+    "2026-11-23:RBRK:SHORT:2",
+    "2026-11-23:SYY:SHORT:4",
+    "2026-11-23:ZS:SHORT:1"
   ],
   "evaluation_history": [
     {
@@ -4868,22 +4878,112 @@
       "spy_return_pct": -1.8406807166440387,
       "ticker": "AVGO",
       "ticker_return_pct": -6.040192109384401
+    },
+    {
+      "alpha_return_pct": -11.212515172142767,
+      "benchmark_return_pct": -2.3203990468479763,
+      "date": "2026-11-23",
+      "direction": "SHORT",
+      "entry_price": 227.15,
+      "evaluated_at": "2026-12-03T15:59:53.742761+00:00",
+      "evaluation_id": "2026-11-23:ZS:SHORT:1",
+      "latest_price": 257.8900146484375,
+      "learning_reward": -1.0,
+      "position_return_pct": -13.532914218990744,
+      "recommendation_confidence": 95.8,
+      "regime": "nan",
+      "score": 100.0,
+      "spy_return_pct": 2.3203990468479763,
+      "ticker": "ZS",
+      "ticker_return_pct": 13.532914218990744
+    },
+    {
+      "alpha_return_pct": 15.350755657643855,
+      "benchmark_return_pct": -2.3203990468479763,
+      "date": "2026-11-23",
+      "direction": "SHORT",
+      "entry_price": 115.96,
+      "evaluated_at": "2026-12-03T15:59:54.096058+00:00",
+      "evaluation_id": "2026-11-23:RBRK:SHORT:2",
+      "latest_price": 100.8499984741211,
+      "learning_reward": 1.0,
+      "position_return_pct": 13.030356610795879,
+      "recommendation_confidence": 93.65,
+      "regime": "nan",
+      "score": 100.0,
+      "spy_return_pct": 2.3203990468479763,
+      "ticker": "RBRK",
+      "ticker_return_pct": -13.030356610795879
+    },
+    {
+      "alpha_return_pct": 4.66381675299915,
+      "benchmark_return_pct": -2.3203990468479763,
+      "date": "2026-11-23",
+      "direction": "SHORT",
+      "entry_price": 211.23,
+      "evaluated_at": "2026-12-03T15:59:54.392450+00:00",
+      "evaluation_id": "2026-11-23:OKTA:SHORT:3",
+      "latest_price": 206.27999877929688,
+      "learning_reward": 0.93276335059983,
+      "position_return_pct": 2.343417706151174,
+      "recommendation_confidence": 92.35,
+      "regime": "nan",
+      "score": 98.56,
+      "spy_return_pct": 2.3203990468479763,
+      "ticker": "OKTA",
+      "ticker_return_pct": -2.343417706151174
+    },
+    {
+      "alpha_return_pct": 0.9383128030909127,
+      "benchmark_return_pct": -2.3203990468479763,
+      "date": "2026-11-23",
+      "direction": "SHORT",
+      "entry_price": 79.59,
+      "evaluated_at": "2026-12-03T15:59:54.769526+00:00",
+      "evaluation_id": "2026-11-23:SYY:SHORT:4",
+      "latest_price": 80.69000244140625,
+      "learning_reward": 0.18766256061818254,
+      "position_return_pct": -1.3820862437570636,
+      "recommendation_confidence": 92.15,
+      "regime": "nan",
+      "score": 98.24,
+      "spy_return_pct": 2.3203990468479763,
+      "ticker": "SYY",
+      "ticker_return_pct": 1.3820862437570636
+    },
+    {
+      "alpha_return_pct": -8.109579099982422,
+      "benchmark_return_pct": -2.3203990468479763,
+      "date": "2026-11-23",
+      "direction": "SHORT",
+      "entry_price": 360.02,
+      "evaluated_at": "2026-12-03T15:59:55.095651+00:00",
+      "evaluation_id": "2026-11-23:PANW:SHORT:5",
+      "latest_price": 397.57000732421875,
+      "learning_reward": -1.0,
+      "position_return_pct": -10.429978146830399,
+      "recommendation_confidence": 91.1,
+      "regime": "nan",
+      "score": 96.56,
+      "spy_return_pct": 2.3203990468479763,
+      "ticker": "PANW",
+      "ticker_return_pct": 10.429978146830399
     }
   ],
   "last_evaluation_summary": {
-    "avg_alpha_return_pct": 1.8025787387110777,
+    "avg_alpha_return_pct": 0.3261581883217456,
     "best": {
-      "alpha_return_pct": 9.999771942227008,
-      "ticker": "AMD"
+      "alpha_return_pct": 15.350755657643855,
+      "ticker": "RBRK"
     },
-    "evaluated_new": 9,
-    "win_rate": 0.5555555555555556,
+    "evaluated_new": 5,
+    "win_rate": 0.6,
     "worst": {
-      "alpha_return_pct": -3.725127326853561,
-      "ticker": "NET"
+      "alpha_return_pct": -11.212515172142767,
+      "ticker": "ZS"
     }
   },
-  "last_updated": "2026-11-23T15:41:15.830995+00:00",
+  "last_updated": "2026-12-03T15:59:55.095873+00:00",
   "learned_weights": {
     "analyst_revisions": 0.0643727610800488,
     "earnings_quality": 0.046254032026048754,
